@@ -12,7 +12,7 @@ function Signup() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/signup",
+        "https://student-management-system-84lu.onrender.com/signup",
         { name, email, password }
       );
 
